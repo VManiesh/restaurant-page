@@ -1,5 +1,9 @@
+/*--------------------------------------------------------------------------------*/
+/* Common section */
+
 :root{
   --color-primary: rgb(0, 15, 47);
+  --sec-height: 60vh;
 }
 
 *{
@@ -16,10 +20,14 @@ button{
   background-color: var(--color-primary);
 }
 
+/*--------------------------------------------------------------------------------*/
+/* Header section */
+
 header{
   width: 100%;
   height: 10vh;
   position: sticky;
+  top: 0;
   background-color: blueviolet;
 
   display: flex;
@@ -46,4 +54,13 @@ header{
       color: rgba(255, 255, 255, 0.436);
     }
   }
+}
+
+/*--------------------------------------------------------------------------------*/
+/* Content */
+
+.section{
+  width: 100%;
+  height: var(--sec-height);
+  border-bottom: 1px white solid;
 }
