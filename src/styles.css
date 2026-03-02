@@ -5,6 +5,8 @@
   --color-primary: rgb(255, 128, 0);
   --color-secondary: rgb(255, 255, 255);
   --sec-height: 90vh;
+
+  --font-big: 3vw;
 }
 
 *{
@@ -105,9 +107,47 @@ header{
 #hero-text{
   color: var(--color-primary);
   margin-bottom: 16px;
-  font-size: 3vw;
+  font-size: var(--font-big);
 }
 
 /*--------------------------------------------------------------------------------*/
 /* Section About */
 
+.section-about{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 64px;
+
+  h1{
+    font-weight: lighter;
+    font-size: x-large;
+    font-size: var(--font-big);
+    color: var(--color-primary);
+  }
+
+  p{
+    text-align: center;
+  }
+}
+
+.card-container{
+  display: flex;
+  gap: 32px;
+}
+
+.card{
+  --card-size: 256px;
+
+  height: var(--card-size);
+  width: var(--card-size);
+  border: 1px dashed black;
+  border-radius: 8px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: larger;
+  color: var(--color-primary);
+}
