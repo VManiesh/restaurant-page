@@ -151,3 +151,20 @@ header{
   font-size: larger;
   color: var(--color-primary);
 }
+
+/*--------------------------------------------------------------------------------*/
+/* Section About */
+
+.section-contact{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 128px;
+
+  h1{
+    font-weight: lighter;
+    font-size: x-large;
+    font-size: var(--font-big);
+  }
+}
